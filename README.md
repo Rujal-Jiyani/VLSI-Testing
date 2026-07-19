@@ -1,1 +1,1 @@
-# VLSI-Testing
+# vlsi-testing-atpg
